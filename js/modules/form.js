@@ -11,12 +11,12 @@ const MIN_MESSAGE = 20;
 const SERVICE_TO_TYPE = {
   'Sistemas sob medida': 'Sistema sob medida',
   'Aplicação web': 'Aplicação web',
-  'Aplicativo mobile': 'Aplicativo mobile',
+  'Backend para apps': 'Backend para apps',
   APIs: 'APIs e integrações',
   'Microsserviços': 'APIs e integrações',
   'Integrações': 'APIs e integrações',
-  'Automações': 'Automação e IA',
-  'Inteligência artificial': 'Automação e IA',
+  'Automações': 'APIs e integrações',
+  'Testes e performance': 'Performance e testes',
 };
 
 const rules = {
