@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>XPRZ - Software House | Sistemas sob medida, web, mobile e IA</title>
+  <meta name="description" content="Software house que projeta, desenvolve e mantém sistemas sob medida, aplicações web, aplicativos mobile, APIs, integrações, automações e soluções com inteligência artificial.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://alexandreosovski.github.io/software-house/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="XPRZ - Software House">
+  <meta property="og:title" content="XPRZ - Software House | Software sob medida, construído para durar">
+  <meta property="og:description" content="Sistemas, aplicações web e mobile, APIs, integrações e IA aplicada, com engenharia de verdade do início ao fim.">
+  <meta property="og:url" content="https://alexandreosovski.github.io/software-house/">
+  <meta property="og:image" content="https://alexandreosovski.github.io/software-house/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="css/main.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "XPRZ - Software House",
+    "url": "https://alexandreosovski.github.io/software-house/",
+    "email": "contato@xprz.com.br",
+    "description": "Software house especializada em sistemas sob medida, aplicações web e mobile, APIs, integrações, automações e inteligência artificial.",
+    "areaServed": "BR",
+    "knowsAbout": ["Desenvolvimento de software", "Aplicações web", "Aplicativos mobile", "APIs", "Microsserviços", "Integrações", "Automação", "Inteligência artificial"]
+  }
+  </script>
+</head>
+<body>
+  <!-- ============ HEADER ============ -->
+  <header class="header" data-header>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <div class="header__inner wrap">
+      <a class="brand" href="#topo" aria-label="XPRZ — início">
+        <svg class="brand__mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false">
+          <rect x="1" y="1" width="30" height="30" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M9 23V9h14" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <rect x="15" y="15" width="8" height="8" fill="currentColor"/>
+        </svg>
+        <span class="brand__name">XPRZ</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#sobre">Sobre</a></li>
+          <li><a class="nav__link" href="#servicos">Serviços</a></li>
+          <li><a class="nav__link" href="#solucoes">Soluções</a></li>
+          <li><a class="nav__link" href="#processo">Processo</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--small btn--outline header__cta" href="#contato">
+        <span>Iniciar projeto</span>
+        <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu" data-menu-toggle>
+        <span class="menu-toggle__line"></span>
+        <span class="menu-toggle__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="menu" id="menu" data-menu hidden>
+    <nav class="menu__inner wrap" aria-label="Menu">
+      <ol class="menu__list">
+        <li><a class="menu__link" href="#sobre"><span class="menu__index">01</span>Sobre<span class="menu__hint">Quem somos</span></a></li>
+        <li><a class="menu__link" href="#servicos"><span class="menu__index">02</span>Serviços<span class="menu__hint">O que construímos</span></a></li>
+        <li><a class="menu__link" href="#solucoes"><span class="menu__index">03</span>Soluções<span class="menu__hint">Problemas que resolvemos</span></a></li>
+        <li><a class="menu__link" href="#processo"><span class="menu__index">04</span>Processo<span class="menu__hint">Como trabalhamos</span></a></li>
+        <li><a class="menu__link" href="#contato"><span class="menu__index">05</span>Contato<span class="menu__hint">Fale com a gente</span></a></li>
+      </ol>
+      <p class="menu__foot mono">contato@xprz.com.br</p>
+    </nav>
+  </div>
+
+  <main id="conteudo">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero section--dark" id="topo" data-theme="dark" aria-labelledby="hero-title">
+      <canvas class="hero__field" data-field aria-hidden="true"></canvas>
+      <div class="hero__inner wrap">
+        <p class="eyebrow hero__eyebrow" data-enter style="--d:0">
+          <span class="eyebrow__dot" aria-hidden="true"></span>Software house · Engenharia de produto
+        </p>
+
+        <h1 class="hero__title" id="hero-title">
+          <span class="line"><span data-enter style="--d:1">Software sob medida,</span></span>
+          <span class="line"><span data-enter style="--d:2">construído para <em>durar.</em></span></span>
+        </h1>
+
+        <div class="hero__bottom">
+          <p class="hero__lead" data-enter style="--d:3">
+            Projetamos, desenvolvemos e mantemos sistemas, aplicações e integrações para empresas que tratam tecnologia como parte central do negócio. Do primeiro diagnóstico à evolução contínua.
+          </p>
+          <div class="hero__actions" data-enter style="--d:4">
+            <a class="btn btn--light" href="#contato">
+              <span>Conversar sobre um projeto</span>
+              <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+            </a>
+            <a class="link link--light" href="#servicos">Ver serviços</a>
+          </div>
+        </div>
+
+        <ul class="hero__index mono" data-enter style="--d:5" aria-label="Frentes de atuação">
+          <li><span>01</span>Sistemas sob medida</li>
+          <li><span>02</span>Web &amp; Mobile</li>
+          <li><span>03</span>APIs &amp; Integrações</li>
+          <li><span>04</span>Automação &amp; IA</li>
+        </ul>
+      </div>
+      <a class="hero__scroll mono" href="#sobre" aria-label="Rolar para a seção Sobre">
+        <span class="hero__scroll-line" aria-hidden="true"></span>Role
+      </a>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="section about" id="sobre" aria-labelledby="sobre-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="section-head__label mono"><span>01</span>Sobre</p>
+          <h2 class="section-head__title" id="sobre-title">
+            Uma software house para quem precisa de tecnologia que <em>sustenta</em> o negócio, e não de mais uma ferramenta para administrar.
+          </h2>
+        </header>
+
+        <div class="about__grid">
+          <div class="about__text">
+            <p>Somos uma equipe de engenharia que trabalha próxima de quem decide. Entendemos a operação antes de escrever a primeira linha de código, e por isso cada sistema que entregamos nasce de um problema real, com critérios claros do que precisa funcionar.</p>
+            <p>Acreditamos que bom software é aquele que continua fácil de mudar. Arquitetura simples onde dá, robusta onde precisa, documentação no repositório e decisões técnicas explicadas em linguagem de negócio.</p>
+          </div>
+
+          <ol class="principles">
+            <li class="principle">
+              <span class="principle__index mono">A</span>
+              <h3 class="principle__title">Engenharia antes de ferramenta</h3>
+              <p class="principle__text">Escolhemos a tecnologia pelo problema, nunca o contrário. A stack certa é a que sua equipe consegue operar e evoluir.</p>
+            </li>
+            <li class="principle">
+              <span class="principle__index mono">B</span>
+              <h3 class="principle__title">Transparência em cada etapa</h3>
+              <p class="principle__text">Escopo, prazos e riscos acordados por escrito. Você acompanha o progresso em entregas curtas e testáveis.</p>
+            </li>
+            <li class="principle">
+              <span class="principle__index mono">C</span>
+              <h3 class="principle__title">Responsabilidade pelo que entregamos</h3>
+              <p class="principle__text">O código é seu, o conhecimento também. Ficamos depois do lançamento para manter, medir e melhorar.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVIÇOS ============ -->
+    <section class="section section--muted services" id="servicos" aria-labelledby="servicos-title">
+      <div class="wrap">
+        <header class="section-head section-head--split">
+          <p class="section-head__label mono"><span>02</span>Serviços</p>
+          <h2 class="section-head__title" id="servicos-title">Oito frentes de engenharia, <em>uma só equipe.</em></h2>
+          <p class="section-head__lead">Da concepção do produto à operação em produção. Atuamos em projetos completos ou em frentes específicas, integrados ao seu time.</p>
+        </header>
+
+        <ul class="service-list">
+          <li class="service">
+            <a class="service__link" href="#contato" data-service="Sistemas sob medida">
+              <span class="service__index mono">01</span>
+              <h3 class="service__title">Sistemas sob medida</h3>
+              <p class="service__text">Plataformas internas, ERPs, portais e sistemas de gestão modelados a partir das regras reais da sua operação.</p>
+              <span class="service__tags mono">Domínio · Regras de negócio · Back-office</span>
+              <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </li>
+          <li class="service">
+            <a class="service__link" href="#contato" data-service="Aplicação web">
+              <span class="service__index mono">02</span>
+              <h3 class="service__title">Aplicações web</h3>
+              <p class="service__text">Produtos SaaS, painéis e áreas do cliente rápidos, acessíveis e prontos para crescer em usuários e funcionalidades.</p>
+              <span class="service__tags mono">SaaS · Dashboards · Portais</span>
+              <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </li>
+          <li class="service">
+            <a class="service__link" href="#contato" data-service="Aplicativo mobile">
+              <span class="service__index mono">03</span>
+              <h3 class="service__title">Aplicativos mobile</h3>
+              <p class="service__text">Apps para iOS e Android, nativos ou multiplataforma, com experiência cuidadosa e publicação nas lojas.</p>
+              <span class="service__tags mono">iOS · Android · Multiplataforma</span>
+              <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </li>
+          <li class="service">
+            <a class="service__link" href="#contato" data-service="APIs">
+              <span class="service__index mono">04</span>
+              <h3 class="service__title">APIs</h3>
+              <p class="service__text">APIs REST e GraphQL bem documentadas, versionadas e seguras, para servir seus produtos e parceiros.</p>
+              <span class="service__tags mono">REST · GraphQL · OpenAPI</span>
+              <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </li>
+          <li class="service">
+            <a class="service__link" href="#contato" data-service="Microsserviços">
+              <span class="service__index mono">05</span>
+              <h3 class="service__title">Microsserviços</h3>
+              <p class="service__text">Arquiteturas distribuídas, orientadas a eventos e observáveis, quando a escala e o time justificam a separação.</p>
+              <span class="service__tags mono">Eventos · Filas · Observabilidade</span>
+              <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </li>
+          <li class="service">
+            <a class="service__link" href="#contato" data-service="Integrações">
+              <span class="service__index mono">06</span>
+              <h3 class="service__title">Integrações</h3>
+              <p class="service__text">Conectamos ERPs, CRMs, meios de pagamento, marketplaces e sistemas legados para que os dados circulem sem retrabalho.</p>
+              <span class="service__tags mono">ERP · CRM · Pagamentos · Legado</span>
+              <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </li>
+          <li class="service">
+            <a class="service__link" href="#contato" data-service="Automações">
+              <span class="service__index mono">07</span>
+              <h3 class="service__title">Automações</h3>
+              <p class="service__text">Rotinas, conciliações e fluxos que hoje dependem de planilhas e trabalho manual passam a rodar sozinhos, com rastreabilidade.</p>
+              <span class="service__tags mono">Workflows · Jobs · Conciliação</span>
+              <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </li>
+          <li class="service">
+            <a class="service__link" href="#contato" data-service="Inteligência artificial">
+              <span class="service__index mono">08</span>
+              <h3 class="service__title">Inteligência artificial</h3>
+              <p class="service__text">Assistentes, busca semântica, extração de documentos e agentes integrados aos seus dados, com avaliação e controle de custo.</p>
+              <span class="service__tags mono">LLMs · RAG · Agentes</span>
+              <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SOLUÇÕES ============ -->
+    <section class="section section--dark solutions" id="solucoes" data-theme="dark" aria-labelledby="solucoes-title">
+      <div class="wrap">
+        <header class="section-head section-head--split">
+          <p class="section-head__label mono"><span>03</span>Soluções</p>
+          <h2 class="section-head__title" id="solucoes-title">Problemas de negócio que a tecnologia <em>resolve bem.</em></h2>
+          <p class="section-head__lead">Alguns cenários em que costumamos atuar. Se o seu desafio for parecido, a conversa começa por ele, não pela ferramenta.</p>
+        </header>
+
+        <div class="solution-grid">
+          <article class="solution">
+            <p class="solution__problem mono"><span>Problema</span>A operação vive em planilhas</p>
+            <svg class="solution__visual" viewBox="0 0 240 80" aria-hidden="true" focusable="false">
+<rect class="d-muted" x="8" y="18" width="18" height="12"/><rect class="d-muted" x="30" y="18" width="18" height="12"/><rect class="d-muted" x="52" y="18" width="18" height="12"/>
+<rect class="d-muted" x="8" y="34" width="18" height="12"/><rect class="d-muted" x="30" y="34" width="18" height="12"/><rect class="d-muted" x="52" y="34" width="18" height="12"/>
+<rect class="d-muted" x="8" y="50" width="18" height="12"/><rect class="d-muted" x="30" y="50" width="18" height="12"/><rect class="d-muted" x="52" y="50" width="18" height="12"/>
+<path class="d-line" d="M78 40H160"/><path class="d-pulse" d="M78 40H160"/>
+<rect class="d-strong" x="168" y="12" width="56" height="56"/><path class="d-line" d="M168 26h56M180 38h32M180 48h24"/>
+            </svg>
+            <h3 class="solution__title">Processos críticos centralizados em um sistema único</h3>
+            <p class="solution__text">Transformamos controles espalhados em um sistema com permissões, histórico e regras validadas, sem perder a flexibilidade que a equipe já tinha.</p>
+          </article>
+          <article class="solution">
+            <p class="solution__problem mono"><span>Problema</span>Sistema legado trava a evolução</p>
+            <svg class="solution__visual" viewBox="0 0 240 80" aria-hidden="true" focusable="false">
+<rect class="d-dash" x="8" y="12" width="76" height="56"/><rect class="d-muted" x="16" y="20" width="26" height="18"/><rect class="d-muted" x="16" y="44" width="26" height="16"/><rect class="d-muted" x="50" y="20" width="26" height="40"/>
+<path class="d-line" d="M84 40H150"/><path class="d-pulse" d="M84 40H150"/>
+<rect class="d-strong" x="158" y="12" width="26" height="24"/><rect class="d-strong" x="190" y="12" width="26" height="24"/><rect class="d-strong" x="158" y="44" width="26" height="24"/><rect class="d-dash" x="190" y="44" width="26" height="24"/>
+            </svg>
+            <h3 class="solution__title">Modernização gradual, sem parar a empresa</h3>
+            <p class="solution__text">Isolamos módulos, criamos APIs ao redor do legado e migramos por partes, com testes que garantem o comportamento atual.</p>
+          </article>
+          <article class="solution">
+            <p class="solution__problem mono"><span>Problema</span>Ferramentas que não conversam</p>
+            <svg class="solution__visual" viewBox="0 0 240 80" aria-hidden="true" focusable="false">
+<circle class="d-strong" cx="120" cy="40" r="12"/><circle class="d-fill" cx="120" cy="40" r="3"/>
+<circle class="d-line" cx="36" cy="16" r="7"/><circle class="d-line" cx="36" cy="64" r="7"/><circle class="d-line" cx="204" cy="16" r="7"/><circle class="d-line" cx="204" cy="64" r="7"/>
+<path class="d-line" d="M43 19 108 36M43 61 108 44M197 19 132 36M197 61 132 44"/>
+<path class="d-pulse" d="M43 19 108 36"/><path class="d-pulse d-pulse--b" d="M132 44 197 61"/><path class="d-pulse d-pulse--c" d="M43 61 108 44"/>
+            </svg>
+            <h3 class="solution__title">Dados integrados e consistentes entre sistemas</h3>
+            <p class="solution__text">Integrações orientadas a eventos entre ERP, CRM, e-commerce e financeiro, com monitoramento e reprocessamento de falhas.</p>
+          </article>
+          <article class="solution">
+            <p class="solution__problem mono"><span>Problema</span>Trabalho manual e repetitivo</p>
+            <svg class="solution__visual" viewBox="0 0 240 80" aria-hidden="true" focusable="false">
+<circle class="d-line" cx="64" cy="40" r="26"/><circle class="d-orbit" cx="64" cy="40" r="26" pathLength="100"/>
+<path class="d-line" d="M98 40H150"/><path class="d-pulse" d="M98 40H150"/>
+<rect class="d-strong" x="158" y="20" width="62" height="40"/><path class="d-check" d="M176 40l8 8 18-16"/>
+            </svg>
+            <h3 class="solution__title">Automação de rotinas com rastreabilidade</h3>
+            <p class="solution__text">Conciliações, emissão de documentos, cobranças e relatórios executados automaticamente, com alertas quando algo foge do esperado.</p>
+          </article>
+          <article class="solution">
+            <p class="solution__problem mono"><span>Problema</span>Atendimento e conhecimento não escalam</p>
+            <svg class="solution__visual" viewBox="0 0 240 80" aria-hidden="true" focusable="false">
+<rect class="d-muted" x="8" y="12" width="40" height="52"/><rect class="d-line" x="16" y="20" width="40" height="52"/>
+<path class="d-line" d="M24 34h24M24 44h24M24 54h16"/>
+<path class="d-line" d="M64 46H112"/><path class="d-pulse" d="M64 46H112"/>
+<circle class="d-strong" cx="128" cy="46" r="14"/><circle class="d-fill" cx="128" cy="46" r="4"/>
+<path class="d-line" d="M144 46H164"/>
+<path class="d-strong" d="M168 24h56v44h-56z"/><path class="d-line" d="M178 36h36M178 46h28M178 56h20"/>
+            </svg>
+            <h3 class="solution__title">IA aplicada ao conhecimento da empresa</h3>
+            <p class="solution__text">Assistentes que consultam documentos, contratos e bases internas com fontes citadas, permissões respeitadas e respostas avaliadas.</p>
+          </article>
+          <article class="solution">
+            <p class="solution__problem mono"><span>Problema</span>Uma ideia de produto parada no papel</p>
+            <svg class="solution__visual" viewBox="0 0 240 80" aria-hidden="true" focusable="false">
+<circle class="d-fill" cx="20" cy="56" r="4"/><path class="d-line" d="M24 56H52"/>
+<rect class="d-line" x="56" y="40" width="32" height="28"/><path class="d-line" d="M88 54H112"/>
+<rect class="d-line" x="116" y="28" width="40" height="40"/><path class="d-line" d="M156 48H172"/>
+<rect class="d-strong" x="176" y="12" width="52" height="56"/><path class="d-line" d="M176 24h52"/>
+<path class="d-pulse" d="M24 56H52"/><path class="d-pulse d-pulse--b" d="M88 54H112"/><path class="d-pulse d-pulse--c" d="M156 48H172"/>
+            </svg>
+            <h3 class="solution__title">Do conceito ao produto digital em produção</h3>
+            <p class="solution__text">Definimos o escopo essencial, validamos com usuários reais e lançamos uma primeira versão sólida, pronta para crescer.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ PROCESSO ============ -->
+    <section class="section section--muted process" id="processo" aria-labelledby="processo-title">
+      <div class="wrap">
+        <header class="section-head section-head--split">
+          <p class="section-head__label mono"><span>04</span>Processo</p>
+          <h2 class="section-head__title" id="processo-title">Cinco etapas, <em>nenhuma surpresa.</em></h2>
+          <p class="section-head__lead">Um processo claro, com entregas curtas e pontos de decisão definidos. Você sabe o que está sendo feito, por quê e quando.</p>
+        </header>
+
+        <div class="process__body" data-process>
+          <div class="process__rail" role="tablist" aria-label="Etapas do processo">
+            <span class="process__progress" aria-hidden="true" data-process-progress></span>
+            <button class="step" role="tab" id="step-tab-1" aria-controls="step-panel-1" aria-selected="true" tabindex="0">
+              <span class="step__index mono">01</span><span class="step__name">Descoberta</span>
+            </button>
+            <button class="step" role="tab" id="step-tab-2" aria-controls="step-panel-2" aria-selected="false" tabindex="-1">
+              <span class="step__index mono">02</span><span class="step__name">Planejamento</span>
+            </button>
+            <button class="step" role="tab" id="step-tab-3" aria-controls="step-panel-3" aria-selected="false" tabindex="-1">
+              <span class="step__index mono">03</span><span class="step__name">Desenvolvimento</span>
+            </button>
+            <button class="step" role="tab" id="step-tab-4" aria-controls="step-panel-4" aria-selected="false" tabindex="-1">
+              <span class="step__index mono">04</span><span class="step__name">Entrega</span>
+            </button>
+            <button class="step" role="tab" id="step-tab-5" aria-controls="step-panel-5" aria-selected="false" tabindex="-1">
+              <span class="step__index mono">05</span><span class="step__name">Evolução</span>
+            </button>
+          </div>
+
+          <div class="process__visual" aria-hidden="true">
+            <svg class="cycle" viewBox="-40 -10 480 420" focusable="false" data-cycle>
+              <circle class="cycle__track" cx="200" cy="200" r="150"/>
+              <circle class="cycle__progress" cx="200" cy="200" r="150" pathLength="100" transform="rotate(-90 200 200)" data-cycle-progress/>
+              <circle class="cycle__inner" cx="200" cy="200" r="104"/>
+              <g class="cycle__node" data-node="0"><circle class="cycle__halo" cx="200.0" cy="50.0" r="16"/><circle class="cycle__dot" cx="200.0" cy="50.0" r="7"/><text class="cycle__label" x="200.0" y="24.0" text-anchor="middle">Descoberta</text></g><g class="cycle__node" data-node="1"><circle class="cycle__halo" cx="342.7" cy="153.6" r="16"/><circle class="cycle__dot" cx="342.7" cy="153.6" r="7"/><text class="cycle__label" x="371.2" y="148.4" text-anchor="start">Planejamento</text></g><g class="cycle__node" data-node="2"><circle class="cycle__halo" cx="288.2" cy="321.4" r="16"/><circle class="cycle__dot" cx="288.2" cy="321.4" r="7"/><text class="cycle__label" x="305.8" y="349.6" text-anchor="start">Desenvolvimento</text></g><g class="cycle__node" data-node="3"><circle class="cycle__halo" cx="111.8" cy="321.4" r="16"/><circle class="cycle__dot" cx="111.8" cy="321.4" r="7"/><text class="cycle__label" x="94.2" y="349.6" text-anchor="end">Entrega</text></g><g class="cycle__node" data-node="4"><circle class="cycle__halo" cx="57.3" cy="153.6" r="16"/><circle class="cycle__dot" cx="57.3" cy="153.6" r="7"/><text class="cycle__label" x="28.8" y="148.4" text-anchor="end">Evolução</text></g>
+              <text class="cycle__num" x="200" y="232" text-anchor="middle" data-cycle-num>01</text>
+            </svg>
+          </div>
+          <div class="process__panels">
+            <div class="step-panel" role="tabpanel" id="step-panel-1" aria-labelledby="step-tab-1">
+              <div class="step-panel__content">
+                <h3 class="step-panel__title">Descoberta</h3>
+                <p class="step-panel__text">Entrevistamos quem usa e quem decide, mapeamos processos, sistemas existentes e restrições. O objetivo é entender o problema com precisão antes de propor qualquer solução.</p>
+                <ul class="step-panel__list mono" aria-label="Resultados da etapa">
+                  <li>Mapa do processo atual</li><li>Objetivos e critérios de sucesso</li><li>Riscos e premissas</li>
+                </ul>
+              </div>
+            </div>
+            <div class="step-panel" role="tabpanel" id="step-panel-2" aria-labelledby="step-tab-2" hidden>
+              <div class="step-panel__content">
+                <h3 class="step-panel__title">Planejamento</h3>
+                <p class="step-panel__text">Definimos arquitetura, escopo da primeira versão, cronograma e investimento. Tudo registrado por escrito, com prioridades claras e o que fica para depois.</p>
+                <ul class="step-panel__list mono" aria-label="Resultados da etapa">
+                  <li>Arquitetura proposta</li><li>Escopo e roadmap</li><li>Proposta com prazos e custos</li>
+                </ul>
+              </div>
+            </div>
+            <div class="step-panel" role="tabpanel" id="step-panel-3" aria-labelledby="step-tab-3" hidden>
+              <div class="step-panel__content">
+                <h3 class="step-panel__title">Desenvolvimento</h3>
+                <p class="step-panel__text">Ciclos curtos com entregas demonstráveis em ambiente de testes. Revisão de código, testes automatizados e integração contínua desde o primeiro dia.</p>
+                <ul class="step-panel__list mono" aria-label="Resultados da etapa">
+                  <li>Entregas quinzenais testáveis</li><li>Code review e testes</li><li>Pipeline de CI/CD</li>
+                </ul>
+              </div>
+            </div>
+            <div class="step-panel" role="tabpanel" id="step-panel-4" aria-labelledby="step-tab-4" hidden>
+              <div class="step-panel__content">
+                <h3 class="step-panel__title">Entrega</h3>
+                <p class="step-panel__text">Publicação planejada, migração de dados quando necessário e acompanhamento próximo nos primeiros dias. Sua equipe recebe treinamento e documentação.</p>
+                <ul class="step-panel__list mono" aria-label="Resultados da etapa">
+                  <li>Go-live assistido</li><li>Documentação técnica e de uso</li><li>Repositório e acessos transferidos</li>
+                </ul>
+              </div>
+            </div>
+            <div class="step-panel" role="tabpanel" id="step-panel-5" aria-labelledby="step-tab-5" hidden>
+              <div class="step-panel__content">
+                <h3 class="step-panel__title">Evolução</h3>
+                <p class="step-panel__text">Software em produção é um organismo vivo. Monitoramos, corrigimos, otimizamos e evoluímos o produto a partir de dados de uso e das novas necessidades do negócio.</p>
+                <ul class="step-panel__list mono" aria-label="Resultados da etapa">
+                  <li>Monitoramento e alertas</li><li>Manutenção contínua</li><li>Roadmap de evolução</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DIFERENCIAIS ============ -->
+    <section class="section section--dark values" id="diferenciais" data-theme="dark" aria-labelledby="diferenciais-title">
+      <div class="wrap values__grid">
+        <header class="values__head">
+          <p class="section-head__label mono"><span>05</span>Diferenciais</p>
+          <h2 class="section-head__title" id="diferenciais-title">O que não <em>negociamos</em> em nenhum projeto.</h2>
+          <p class="section-head__lead">Independentemente do tamanho ou do prazo, estes compromissos fazem parte de tudo o que entregamos.</p>
+        </header>
+
+        <ol class="value-list">
+          <li class="value">
+            <span class="value__index mono">01</span>
+            <div>
+              <h3 class="value__title">Qualidade de código</h3>
+              <p class="value__text">Código legível, revisado e coberto por testes. Padrões consistentes que permitem que qualquer desenvolvedor entenda e evolua o sistema.</p>
+            </div>
+          </li>
+          <li class="value">
+            <span class="value__index mono">02</span>
+            <div>
+              <h3 class="value__title">Arquitetura escalável</h3>
+              <p class="value__text">Estruturas pensadas para crescer em usuários, dados e funcionalidades, sem complexidade antecipada e sem reescritas inesperadas.</p>
+            </div>
+          </li>
+          <li class="value">
+            <span class="value__index mono">03</span>
+            <div>
+              <h3 class="value__title">Segurança desde o início</h3>
+              <p class="value__text">Autenticação robusta, controle de acesso, criptografia, dependências auditadas e adequação à LGPD tratados como requisito, não como etapa final.</p>
+            </div>
+          </li>
+          <li class="value">
+            <span class="value__index mono">04</span>
+            <div>
+              <h3 class="value__title">Performance medida</h3>
+              <p class="value__text">Interfaces rápidas, consultas otimizadas e infraestrutura dimensionada com base em métricas reais, não em suposições.</p>
+            </div>
+          </li>
+          <li class="value">
+            <span class="value__index mono">05</span>
+            <div>
+              <h3 class="value__title">Parceria de longo prazo</h3>
+              <p class="value__text">Permanecemos após o lançamento. Conhecemos o seu sistema e o seu negócio, e isso torna cada nova evolução mais rápida e segura.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section class="section contact" id="contato" aria-labelledby="contato-title">
+      <div class="wrap contact__grid">
+        <div class="contact__intro">
+          <p class="section-head__label mono"><span>06</span>Contato</p>
+          <h2 class="contact__title" id="contato-title">Vamos conversar sobre o <em>seu projeto.</em></h2>
+          <p class="contact__lead">Conte o que você precisa construir ou resolver. Respondemos com perguntas objetivas e, se fizer sentido, marcamos uma conversa para entender os detalhes.</p>
+
+          <dl class="channels">
+            <div class="channels__item">
+              <dt class="mono">E-mail</dt>
+              <dd><a class="link" href="mailto:contato@xprz.com.br">contato@xprz.com.br</a></dd>
+            </div>
+            <div class="channels__item">
+              <dt class="mono">Atendimento</dt>
+              <dd>Remoto, para todo o Brasil</dd>
+            </div>
+            <div class="channels__item">
+              <dt class="mono">Resposta</dt>
+              <dd>Em até um dia útil</dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="form" data-form novalidate aria-describedby="form-note">
+          <fieldset class="form__fieldset">
+            <legend class="form__legend mono">Tipo de projeto</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="tipo" value="Sistema sob medida" checked><span>Sistema sob medida</span></label>
+              <label class="chip"><input type="radio" name="tipo" value="Aplicação web"><span>Aplicação web</span></label>
+              <label class="chip"><input type="radio" name="tipo" value="Aplicativo mobile"><span>Aplicativo mobile</span></label>
+              <label class="chip"><input type="radio" name="tipo" value="APIs e integrações"><span>APIs e integrações</span></label>
+              <label class="chip"><input type="radio" name="tipo" value="Automação e IA"><span>Automação e IA</span></label>
+              <label class="chip"><input type="radio" name="tipo" value="Outro"><span>Outro</span></label>
+            </div>
+          </fieldset>
+
+          <div class="form__row">
+            <div class="field">
+              <label class="field__label" for="f-nome">Nome</label>
+              <input class="field__input" id="f-nome" name="nome" type="text" autocomplete="name" required minlength="2" aria-describedby="f-nome-err">
+              <p class="field__error" id="f-nome-err" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label class="field__label" for="f-email">E-mail</label>
+              <input class="field__input" id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-err">
+              <p class="field__error" id="f-email-err" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="f-empresa">Empresa <span class="field__opt">(opcional)</span></label>
+            <input class="field__input" id="f-empresa" name="empresa" type="text" autocomplete="organization">
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="f-msg">Sobre o projeto</label>
+            <textarea class="field__input field__input--area" id="f-msg" name="mensagem" rows="4" required minlength="20" aria-describedby="f-msg-err f-msg-count"></textarea>
+            <div class="field__meta">
+              <p class="field__error" id="f-msg-err" aria-live="polite"></p>
+              <p class="field__count mono" id="f-msg-count" data-count>0 / 20 mínimo</p>
+            </div>
+          </div>
+
+          <div class="form__foot">
+            <p class="form__note" id="form-note">Seus dados são usados apenas para responder a este contato.</p>
+            <button class="btn btn--dark" type="submit" data-submit>
+              <span>Enviar mensagem</span>
+              <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+            </button>
+          </div>
+
+          <p class="form__status" role="status" aria-live="polite" data-status></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer section--dark" data-theme="dark">
+    <div class="wrap">
+      <div class="footer__top">
+        <p class="footer__statement">Engenharia de software com <em>clareza,</em> do primeiro esboço à produção.</p>
+        <a class="btn btn--light" href="#contato">
+          <span>Iniciar um projeto</span>
+          <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </a>
+      </div>
+
+      <div class="footer__cols">
+        <div class="footer__col footer__col--brand">
+          <a class="brand" href="#topo" aria-label="XPRZ — voltar ao topo">
+            <svg class="brand__mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false">
+              <rect x="1" y="1" width="30" height="30" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M9 23V9h14" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="15" y="15" width="8" height="8" fill="currentColor"/>
+            </svg>
+            <span class="brand__name">XPRZ</span>
+          </a>
+          <p class="footer__about">Software house de sistemas sob medida, aplicações web e mobile, APIs, integrações e inteligência artificial.</p>
+        </div>
+        <nav class="footer__col" aria-label="Navegação do rodapé">
+          <h2 class="footer__title mono">Navegação</h2>
+          <ul>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#solucoes">Soluções</a></li>
+            <li><a href="#processo">Processo</a></li>
+            <li><a href="#diferenciais">Diferenciais</a></li>
+          </ul>
+        </nav>
+        <div class="footer__col">
+          <h2 class="footer__title mono">Serviços</h2>
+          <ul>
+            <li><a href="#servicos">Sistemas sob medida</a></li>
+            <li><a href="#servicos">Aplicações web e mobile</a></li>
+            <li><a href="#servicos">APIs e microsserviços</a></li>
+            <li><a href="#servicos">Integrações e automações</a></li>
+            <li><a href="#servicos">Inteligência artificial</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h2 class="footer__title mono">Contato</h2>
+          <ul>
+            <li><a href="mailto:contato@xprz.com.br">contato@xprz.com.br</a></li>
+            <li><a href="#contato">Formulário de contato</a></li>
+            <li><span>Atendimento remoto · Brasil</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom mono">
+        <p>© <span data-year>2026</span> XPRZ. Todos os direitos reservados.</p>
+        <a class="footer__top-link" href="#topo">Voltar ao topo ↑</a>
+      </div>
+    </div>
+    <p class="footer__wordmark" aria-hidden="true">XPRZ</p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
