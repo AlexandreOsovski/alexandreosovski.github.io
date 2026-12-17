@@ -14,8 +14,10 @@ html[data-brand="xprz"] {
   --x-text: #f4f2f7;
   --x-muted: #b0a9c2;
   --x-faint: #8a849c;
-  --x-blue: #1e7bff;
-  --x-blue-h: #1766d6;
+  /* Azul da marca é #1e7bff; com texto branco ele dá 3,9:1. Os botões usam o tom
+     de hover da própria marca (#1766d6, 5,4:1) para passar em AA. */
+  --x-blue: #1766d6;
+  --x-blue-h: #1257b8;
   --x-violet: #a93bf7;
   --x-violet-l: #c06bff;
   --x-grad: linear-gradient(135deg, #1e7bff, #6c2bf2 28%, #a93bf7 52%, #e4589b 74%, #f89b4f);
