@@ -9,7 +9,9 @@ export function initField(canvas, { reducedMotion = false } = {}) {
   if (!ctx) return;
 
   const SPACING = 22;
-  const BG = '#0a0a0a';
+  let BG = '#0a0a0a';
+  let colColors = [];
+  let gain = 1;
   let width = 0;
   let height = 0;
   let dpr = 1;
@@ -20,6 +22,22 @@ export function initField(canvas, { reducedMotion = false } = {}) {
   let start = performance.now();
   const pointer = { x: -9999, y: -9999, tx: -9999, ty: -9999 };
 
+  // --field-bg e --field-dots ("r,g,b" ou várias paradas "r,g,b|r,g,b|...") vêm do CSS.
+  const readColors = () => {
+    const cs = getComputedStyle(canvas);
+    BG = cs.getPropertyValue('--field-bg').trim() || '#0a0a0a';
+    gain = parseFloat(cs.getPropertyValue('--field-gain')) || 1;
+    const stops = (cs.getPropertyValue('--field-dots').trim() || '255,255,255')
+      .split('|').map((stop) => stop.split(',').map(Number));
+    colColors = Array.from({ length: cols }, (_, i) => {
+      if (stops.length === 1) return stops[0].join(',');
+      const t = (i / Math.max(1, cols - 1)) * (stops.length - 1);
+      const k = Math.min(stops.length - 2, Math.floor(t));
+      const f = t - k;
+      return stops[k].map((c, j) => Math.round(c + (stops[k + 1][j] - c) * f)).join(',');
+    });
+  };
+
   const resize = () => {
     const rect = canvas.getBoundingClientRect();
     dpr = Math.min(window.devicePixelRatio || 1, 1.75);
@@ -29,6 +47,7 @@ export function initField(canvas, { reducedMotion = false } = {}) {
     canvas.height = Math.round(height * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     cols = Math.ceil(width / SPACING) + 1;
+    readColors();
     rows = Math.ceil(height / SPACING) + 1;
     if (!running) draw(performance.now());
   };
@@ -71,9 +90,10 @@ export function initField(canvas, { reducedMotion = false } = {}) {
           a += k * k * 0.55;
           r += k * 0.9;
         }
+        a *= gain;
         if (a < 0.02) continue;
 
-        ctx.fillStyle = `rgba(255,255,255,${Math.min(a, 0.9).toFixed(3)})`;
+        ctx.fillStyle = `rgba(${colColors[i]},${Math.min(a, 0.9).toFixed(3)})`;
         ctx.fillRect(x - r / 2, y - r / 2, r, r);
       }
     }

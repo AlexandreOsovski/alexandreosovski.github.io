@@ -15,6 +15,12 @@ initProcess();
 initForm();
 initField(document.querySelector('[data-field]'), { reducedMotion });
 
+const themeLink = document.querySelector('[data-theme-link]');
+if (themeLink && root.dataset.brand === 'xprz') {
+  themeLink.href = location.pathname;
+  themeLink.textContent = 'Ver versão monocromática';
+}
+
 document.querySelectorAll('[data-year]').forEach((el) => {
   el.textContent = String(new Date().getFullYear());
 });

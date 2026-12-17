@@ -17,6 +17,7 @@ Os scripts usam ES modules, então abra via servidor HTTP (não por `file://`).
 ```
 index.html            # todas as seções (hero, sobre, serviços, soluções, processo, diferenciais, contato, footer)
 css/main.css          # tokens → base → layout → componentes → seções → movimento → responsivo (BEM)
+css/theme-xprz.css    # versão com as cores da marca XPRZ, ativada por ?tema=xprz
 js/main.js            # inicialização
 js/modules/
   header.js           # header fixo, inversão sobre seções escuras, link ativo

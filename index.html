@@ -24,6 +24,22 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
   <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/theme-xprz.css">
+  <script>
+    // Versão com as cores da marca XPRZ: ?tema=xprz
+    (function () {
+      try {
+        if (new URLSearchParams(location.search).get('tema') !== 'xprz') return;
+        var root = document.documentElement;
+        root.dataset.brand = 'xprz';
+        document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0b0814');
+        var font = document.createElement('link');
+        font.rel = 'stylesheet';
+        font.href = 'https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap';
+        document.head.appendChild(font);
+      } catch (e) {}
+    })();
+  </script>
 
   <script type="application/ld+json">
   {
@@ -604,7 +620,10 @@
 
       <div class="footer__bottom mono">
         <p>© <span data-year>2026</span> XPRZ. Todos os direitos reservados.</p>
-        <a class="footer__top-link" href="#topo">Voltar ao topo ↑</a>
+        <div class="footer__links">
+          <a class="footer__top-link" href="?tema=xprz" data-theme-link>Ver versão com cores XPRZ</a>
+          <a class="footer__top-link" href="#topo">Voltar ao topo ↑</a>
+        </div>
       </div>
     </div>
     <p class="footer__wordmark" aria-hidden="true">XPRZ</p>
