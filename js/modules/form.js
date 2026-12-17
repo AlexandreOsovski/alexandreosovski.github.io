@@ -5,7 +5,7 @@
  * - Sem endpoint configurado, abre o cliente de e-mail com a mensagem já preenchida.
  * - Links de serviço com [data-service] pré-selecionam o tipo de projeto.
  */
-const CONTACT_EMAIL = 'contato@xprz.com.br';
+const CONTACT_EMAIL = 'contato@seudominio.com.br';
 const MIN_MESSAGE = 20;
 
 const SERVICE_TO_TYPE = {

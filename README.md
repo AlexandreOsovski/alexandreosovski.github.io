@@ -1,4 +1,4 @@
-# XPRZ — site institucional
+# Alexandre Osovski — site
 
 Site estático (HTML, CSS e JavaScript puros, sem build e sem dependências).
 
@@ -17,7 +17,6 @@ Os scripts usam ES modules, então abra via servidor HTTP (não por `file://`).
 ```
 index.html            # todas as seções (hero, sobre, serviços, soluções, processo, diferenciais, contato, footer)
 css/main.css          # tokens → base → layout → componentes → seções → movimento → responsivo (BEM)
-css/theme-xprz.css    # versão com as cores da marca XPRZ, ativada por ?tema=xprz
 js/main.js            # inicialização
 js/modules/
   header.js           # header fixo, inversão sobre seções escuras, link ativo
@@ -32,7 +31,7 @@ favicon.svg, robots.txt, sitemap.xml
 
 - **Publicação:** GitHub Pages em https://alexandreosovski.github.io/software-house/ (branch `main`, raiz).
   Ao usar domínio próprio, troque a URL em `index.html` (canonical/og), `robots.txt` e `sitemap.xml`.
-- **E-mail:** confirme `contato@xprz.com.br` em `index.html` e `js/modules/form.js` (`CONTACT_EMAIL`).
+- **E-mail:** troque `contato@seudominio.com.br` em `index.html` e `js/modules/form.js` (`CONTACT_EMAIL`).
 - **Formulário:** sem configuração, ele abre o cliente de e-mail com a mensagem pronta. Para envio
   direto, adicione `data-endpoint="https://..."` ao `<form>` (Formspree, Getform ou uma API própria
   que aceite JSON via POST).

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   XPRZ — Software house
+   Alexandre Osovski — site
    Estrutura: 1. Tokens · 2. Base · 3. Layout · 4. Componentes · 5. Seções
    · 6. Movimento · 7. Responsivo
    ========================================================================== */
@@ -1015,7 +1015,7 @@ em {
 .footer__top-link { display: inline-flex; align-items: center; min-height: 44px; transition: color var(--t-fast) var(--ease); }
 .footer__top-link:hover { color: var(--c-white); }
 .footer__wordmark {
-  font-size: clamp(5rem, 24vw, 26rem);
+  font-size: clamp(4rem, 15vw, 16rem);
   line-height: 0.75;
   letter-spacing: -0.07em;
   font-weight: 500;
