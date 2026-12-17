@@ -1,19 +1,23 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Alexandre Osovski | Backend Engineer · Node.js, TypeScript, NestJS · Microsserviços</title>
-  <meta name="description" content="Alexandre Osovski, backend engineer. Transformo sistema legado travado em arquitetura que escala: APIs, microsserviços e event-driven com Node.js, TypeScript e NestJS.">
+  <title>Alexandre Osovski | Backend Engineer · Node.js, TypeScript, NestJS · Microservices</title>
+  <meta name="description" content="Alexandre Osovski, backend engineer. I turn stuck legacy systems into architecture that scales: APIs, microservices and event-driven systems with Node.js, TypeScript and NestJS.">
   <meta name="theme-color" content="#0a0a0a">
   <meta name="color-scheme" content="light">
   <link rel="canonical" href="https://alexandreosovski.github.io/software-house/">
+  <link rel="alternate" hreflang="en" href="https://alexandreosovski.github.io/software-house/">
+  <link rel="alternate" hreflang="pt-BR" href="https://alexandreosovski.github.io/software-house/pt/">
+  <link rel="alternate" hreflang="x-default" href="https://alexandreosovski.github.io/software-house/">
 
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="pt_BR">
   <meta property="og:site_name" content="Alexandre Osovski">
   <meta property="og:title" content="Alexandre Osovski | Backend Engineer">
-  <meta property="og:description" content="APIs de pagamento de 720ms para 150ms. Microsserviços dimensionados para 10 milhões de requisições por dia. Backend que escala, sem drama.">
+  <meta property="og:description" content="Payment APIs from 720ms to 150ms. Microservices sized for 10 million requests a day. Backend that scales, without the drama.">
   <meta property="og:url" content="https://alexandreosovski.github.io/software-house/">
   <meta property="og:image" content="https://alexandreosovski.github.io/software-house/share.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -34,18 +38,18 @@
     "address": { "@type": "PostalAddress", "addressLocality": "Curitiba", "addressRegion": "PR", "addressCountry": "BR" },
     "sameAs": ["https://www.linkedin.com/in/alexandre-valente-osovski", "https://github.com/AlexandreOsovski"],
     "url": "https://alexandreosovski.github.io/software-house/",
-    "email": "contato@seudominio.com.br",
-    "description": "Backend engineer especializado em Node.js, TypeScript e NestJS, microsserviços, arquitetura orientada a eventos e modernização de sistemas legados.",
-    "knowsAbout": ["Node.js", "TypeScript", "NestJS", "PHP", "Laravel", "DDD", "Clean Architecture", "Microsserviços", "Event-Driven", "RabbitMQ", "Kafka", "Amazon SQS", "PostgreSQL", "Docker", "AWS"]
+    "email": "contact@yourdomain.com",
+    "description": "Backend engineer specialized in Node.js, TypeScript and NestJS, microservices, event-driven architecture and legacy system modernization.",
+    "knowsAbout": ["Node.js", "TypeScript", "NestJS", "PHP", "Laravel", "DDD", "Clean Architecture", "Microservices", "Event-Driven", "RabbitMQ", "Kafka", "Amazon SQS", "PostgreSQL", "Docker", "AWS"]
   }
   </script>
 </head>
 <body>
   <!-- ============ HEADER ============ -->
   <header class="header" data-header>
-    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <a class="skip-link" href="#content">Skip to content</a>
     <div class="header__inner wrap">
-      <a class="brand" href="#topo" aria-label="Alexandre Osovski — início">
+      <a class="brand" href="#top" aria-label="Alexandre Osovski, home">
         <svg class="brand__mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false">
           <rect x="1" y="1" width="30" height="30" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
           <path d="M9 23V9h14" fill="none" stroke="currentColor" stroke-width="1.5"/>
@@ -54,21 +58,23 @@
         <span class="brand__name">Alexandre Osovski</span>
       </a>
 
-      <nav class="nav" aria-label="Navegação principal">
+      <nav class="nav" aria-label="Main navigation">
         <ul class="nav__list">
-          <li><a class="nav__link" href="#sobre">Sobre</a></li>
-          <li><a class="nav__link" href="#servicos">Serviços</a></li>
-          <li><a class="nav__link" href="#solucoes">Soluções</a></li>
-          <li><a class="nav__link" href="#processo">Processo</a></li>
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#services">Services</a></li>
+          <li><a class="nav__link" href="#solutions">Solutions</a></li>
+          <li><a class="nav__link" href="#process">Process</a></li>
         </ul>
       </nav>
 
-      <a class="btn btn--small btn--outline header__cta" href="#contato">
-        <span>Pedir orçamento</span>
+      <a class="header__lang mono" href="pt/" hreflang="pt-BR" lang="pt-BR" aria-label="PT, versão em português">PT</a>
+
+      <a class="btn btn--small btn--outline header__cta" href="#contact">
+        <span>Get a quote</span>
         <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
       </a>
 
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu" data-menu-toggle>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu" data-menu-toggle>
         <span class="menu-toggle__line"></span>
         <span class="menu-toggle__line"></span>
       </button>
@@ -79,20 +85,20 @@
   <div class="menu" id="menu" data-menu hidden>
     <nav class="menu__inner wrap" aria-label="Menu">
       <ol class="menu__list">
-        <li><a class="menu__link" href="#sobre"><span class="menu__index">01</span>Sobre<span class="menu__hint">Quem sou</span></a></li>
-        <li><a class="menu__link" href="#servicos"><span class="menu__index">02</span>Serviços<span class="menu__hint">O que eu faço</span></a></li>
-        <li><a class="menu__link" href="#solucoes"><span class="menu__index">03</span>Soluções<span class="menu__hint">Problemas que resolvo</span></a></li>
-        <li><a class="menu__link" href="#processo"><span class="menu__index">04</span>Processo<span class="menu__hint">Como trabalho</span></a></li>
-        <li><a class="menu__link" href="#contato"><span class="menu__index">05</span>Contato<span class="menu__hint">Fale comigo</span></a></li>
+        <li><a class="menu__link" href="#about"><span class="menu__index">01</span>About<span class="menu__hint">Who I am</span></a></li>
+        <li><a class="menu__link" href="#services"><span class="menu__index">02</span>Services<span class="menu__hint">What I do</span></a></li>
+        <li><a class="menu__link" href="#solutions"><span class="menu__index">03</span>Solutions<span class="menu__hint">Problems I solve</span></a></li>
+        <li><a class="menu__link" href="#process"><span class="menu__index">04</span>Process<span class="menu__hint">How I work</span></a></li>
+        <li><a class="menu__link" href="#contact"><span class="menu__index">05</span>Contact<span class="menu__hint">Get in touch</span></a></li>
       </ol>
-      <p class="menu__foot mono">contato@seudominio.com.br</p>
+      <p class="menu__foot mono">contact@yourdomain.com</p>
     </nav>
   </div>
 
-  <main id="conteudo">
+  <main id="content">
 
     <!-- ============ HERO ============ -->
-    <section class="hero section--dark" id="topo" data-theme="dark" aria-labelledby="hero-title">
+    <section class="hero section--dark" id="top" data-theme="dark" aria-labelledby="hero-title">
       <canvas class="hero__field" data-field aria-hidden="true"></canvas>
       <div class="hero__inner wrap">
         <p class="eyebrow hero__eyebrow" data-enter style="--d:0">
@@ -100,66 +106,66 @@
         </p>
 
         <h1 class="hero__title" id="hero-title">
-          <span class="line"><span data-enter style="--d:1">Backend que escala,</span></span>
-          <span class="line"><span data-enter style="--d:2"><em>sem drama.</em></span></span>
+          <span class="line"><span data-enter style="--d:1">Backend that scales,</span></span>
+          <span class="line"><span data-enter style="--d:2"><em>without the drama.</em></span></span>
         </h1>
 
         <div class="hero__bottom">
           <p class="hero__lead" data-enter style="--d:3">
-            Sou o Ale, desenvolvedor backend. Gosto de pegar sistema legado travado e transformar em arquitetura que aguenta crescer: APIs, microsserviços e mensageria, com DDD e Clean Architecture.
+            I'm Ale, a backend developer. I like taking a stuck legacy system and turning it into architecture that can grow: APIs, microservices and messaging, built with DDD and Clean Architecture.
           </p>
           <div class="hero__actions" data-enter style="--d:4">
-            <a class="btn btn--light" href="#contato">
-              <span>Falar sobre o meu projeto</span>
+            <a class="btn btn--light" href="#contact">
+              <span>Talk about your project</span>
               <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
             </a>
-            <a class="link link--light" href="#servicos">Ver serviços</a>
+            <a class="link link--light" href="#services">See services</a>
           </div>
         </div>
 
-        <ul class="hero__index mono" data-enter style="--d:5" aria-label="Destaques">
+        <ul class="hero__index mono" data-enter style="--d:5" aria-label="Highlights">
           <li><span>01</span>APIs 720ms → 150ms</li>
-          <li><span>02</span>10M req/dia</li>
-          <li><span>03</span>Palestrante Codecon</li>
-          <li><span>04</span>Criador do MUITTO</li>
+          <li><span>02</span>10M req/day</li>
+          <li><span>03</span>Codecon speaker</li>
+          <li><span>04</span>Creator of MUITTO</li>
         </ul>
       </div>
-      <a class="hero__scroll mono" href="#sobre" aria-label="Rolar para a seção Sobre">
-        <span class="hero__scroll-line" aria-hidden="true"></span>Role
+      <a class="hero__scroll mono" href="#about" aria-label="Scroll to the About section">
+        <span class="hero__scroll-line" aria-hidden="true"></span>Scroll
       </a>
     </section>
 
     <!-- ============ SOBRE ============ -->
-    <section class="section about" id="sobre" aria-labelledby="sobre-title">
+    <section class="section about" id="about" aria-labelledby="about-title">
       <div class="wrap">
         <header class="section-head">
-          <p class="section-head__label mono"><span>01</span>Sobre mim</p>
-          <h2 class="section-head__title" id="sobre-title">
-            Software existe pra resolver problema de gente, <em>não pra exibir arquitetura.</em>
+          <p class="section-head__label mono"><span>01</span>About me</p>
+          <h2 class="section-head__title" id="about-title">
+            Software exists to solve people's problems, <em>not to show off architecture.</em>
           </h2>
         </header>
 
         <div class="about__grid">
           <div class="about__text">
-            <p>Sou desenvolvedor backend e trabalho com Node.js, TypeScript e NestJS, além de PHP e Laravel. Hoje, na Revenda Mais, atuo na migração de um monólito PHP/Yii para microsserviços em NestJS e nas decisões de arquitetura dessa transição.</p>
-            <p>Esse foi o tema da minha palestra na Codecon, "Muito Código pra Pouco Usuário": arquitetura simples onde dá, robusta onde precisa. Também atendo projetos direto com quem decide. Quem conversa com você é quem escreve o código.</p>
+            <p>I'm a backend developer working with Node.js, TypeScript and NestJS, as well as PHP and Laravel. At Revenda Mais I work on migrating a PHP/Yii monolith to NestJS microservices and on the architecture decisions behind that transition.</p>
+            <p>That was the theme of my Codecon talk, "Too Much Code for Too Few Users": simple architecture where possible, robust where it matters. I also take on projects directly with decision makers. The person you talk to is the person who writes the code.</p>
           </div>
 
           <ol class="principles">
             <li class="principle">
               <span class="principle__index mono">A</span>
-              <h3 class="principle__title">APIs de pagamento 79% mais rápidas</h3>
-              <p class="principle__text">De 720ms para 150ms na Excellent Sistemas, com DDD, Clean Architecture e RabbitMQ. Zero incidentes críticos nos 6 meses seguintes.</p>
+              <h3 class="principle__title">Payment APIs 79% faster</h3>
+              <p class="principle__text">From 720ms to 150ms at Excellent Sistemas, with DDD, Clean Architecture and RabbitMQ. Zero critical incidents in the following 6 months.</p>
             </li>
             <li class="principle">
               <span class="principle__index mono">B</span>
-              <h3 class="principle__title">Microsserviços para 10M de requisições/dia</h3>
-              <p class="principle__text">Serviços em NestJS dimensionados para essa carga, com p95/p99 abaixo de 800ms em testes de carga com k6.</p>
+              <h3 class="principle__title">Microservices for 10M requests/day</h3>
+              <p class="principle__text">NestJS services sized for that load, with p95/p99 under 800ms in k6 load tests.</p>
             </li>
             <li class="principle">
               <span class="principle__index mono">C</span>
-              <h3 class="principle__title">APIs do Habib's 3.0 e o MUITTO</h3>
-              <p class="principle__text">Otimizei as APIs de um app com mais de 10M de downloads. Criei o MUITTO, test runner para TypeScript open source, sem dependências em runtime.</p>
+              <h3 class="principle__title">Habib's 3.0 APIs and MUITTO</h3>
+              <p class="principle__text">Optimized the APIs of an app with over 10M downloads. Built MUITTO, an open source TypeScript test runner with zero runtime dependencies.</p>
             </li>
           </ol>
         </div>
@@ -167,84 +173,84 @@
     </section>
 
     <!-- ============ SERVIÇOS ============ -->
-    <section class="section section--muted services" id="servicos" aria-labelledby="servicos-title">
+    <section class="section section--muted services" id="services" aria-labelledby="services-title">
       <div class="wrap">
         <header class="section-head section-head--split">
-          <p class="section-head__label mono"><span>02</span>Serviços</p>
-          <h2 class="section-head__title" id="servicos-title">O que eu posso <em>construir para você.</em></h2>
-          <p class="section-head__lead">Do zero até a produção, ou a parte do seu sistema que está travando. Também reforço times que já existem, por projeto ou por período.</p>
+          <p class="section-head__label mono"><span>02</span>Services</p>
+          <h2 class="section-head__title" id="services-title">What I can <em>build for you.</em></h2>
+          <p class="section-head__lead">From zero to production, or the part of your system that is holding you back. I also join existing teams, per project or for a set period.</p>
         </header>
 
         <ul class="service-list">
           <li class="service">
-            <a class="service__link" href="#contato" data-service="Sistemas sob medida">
+            <a class="service__link" href="#contact" data-service="Custom system">
               <span class="service__index mono">01</span>
-              <h3 class="service__title">Sistemas sob medida</h3>
-              <p class="service__text">Plataformas internas, portais e sistemas de gestão modelados com DDD a partir das regras reais da sua operação.</p>
+              <h3 class="service__title">Custom systems</h3>
+              <p class="service__text">Internal platforms, portals and management systems modeled with DDD from the real rules of your business.</p>
               <span class="service__tags mono">DDD · Clean Architecture · PostgreSQL</span>
               <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
             </a>
           </li>
           <li class="service">
-            <a class="service__link" href="#contato" data-service="Aplicação web">
+            <a class="service__link" href="#contact" data-service="Web application">
               <span class="service__index mono">02</span>
-              <h3 class="service__title">Aplicações web</h3>
-              <p class="service__text">Produtos SaaS, painéis e áreas do cliente rápidos, acessíveis e prontos para crescer em usuários e funcionalidades.</p>
+              <h3 class="service__title">Web applications</h3>
+              <p class="service__text">SaaS products, dashboards and customer portals that are fast, accessible and ready to grow in users and features.</p>
               <span class="service__tags mono">SaaS · Laravel · Next.js</span>
               <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
             </a>
           </li>
           <li class="service">
-            <a class="service__link" href="#contato" data-service="Backend para apps">
+            <a class="service__link" href="#contact" data-service="Backend for apps">
               <span class="service__index mono">03</span>
-              <h3 class="service__title">Backend para apps</h3>
-              <p class="service__text">APIs que aguentam o pico de um app com milhões de usuários, com cache, filas e consultas otimizadas.</p>
+              <h3 class="service__title">Backend for apps</h3>
+              <p class="service__text">APIs that handle the peak traffic of an app with millions of users, with caching, queues and optimized queries.</p>
               <span class="service__tags mono">Node.js · NestJS · Prisma</span>
               <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
             </a>
           </li>
           <li class="service">
-            <a class="service__link" href="#contato" data-service="APIs">
+            <a class="service__link" href="#contact" data-service="APIs and integrations">
               <span class="service__index mono">04</span>
               <h3 class="service__title">APIs</h3>
-              <p class="service__text">APIs REST bem documentadas, versionadas e seguras, com tempo de resposta medido, não estimado.</p>
+              <p class="service__text">Well documented, versioned and secure REST APIs, with response times measured, not guessed.</p>
               <span class="service__tags mono">REST · GraphQL · OpenAPI</span>
               <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
             </a>
           </li>
           <li class="service">
-            <a class="service__link" href="#contato" data-service="Microsserviços">
+            <a class="service__link" href="#contact" data-service="APIs and integrations">
               <span class="service__index mono">05</span>
-              <h3 class="service__title">Microsserviços</h3>
-              <p class="service__text">Migração gradual de monólito para serviços desacoplados e orientados a eventos, quando a escala justifica.</p>
-              <span class="service__tags mono">Eventos · Filas · Observabilidade</span>
+              <h3 class="service__title">Microservices</h3>
+              <p class="service__text">Gradual migration from a monolith to decoupled, event-driven services, when scale justifies it.</p>
+              <span class="service__tags mono">Events · Queues · Observability</span>
               <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
             </a>
           </li>
           <li class="service">
-            <a class="service__link" href="#contato" data-service="Integrações">
+            <a class="service__link" href="#contact" data-service="APIs and integrations">
               <span class="service__index mono">06</span>
-              <h3 class="service__title">Integrações</h3>
-              <p class="service__text">Conecto ERPs, CRMs, meios de pagamento, marketplaces e sistemas legados para que os dados circulem sem retrabalho.</p>
-              <span class="service__tags mono">ERP · CRM · Pagamentos · Legado</span>
+              <h3 class="service__title">Integrations</h3>
+              <p class="service__text">I connect ERPs, CRMs, payment providers, marketplaces and legacy systems so data flows without rework.</p>
+              <span class="service__tags mono">ERP · CRM · Payments · Legacy</span>
               <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
             </a>
           </li>
           <li class="service">
-            <a class="service__link" href="#contato" data-service="Automações">
+            <a class="service__link" href="#contact" data-service="APIs and integrations">
               <span class="service__index mono">07</span>
-              <h3 class="service__title">Automações</h3>
-              <p class="service__text">Rotinas, conciliações e fluxos que hoje dependem de planilhas e trabalho manual passam a rodar sozinhos, com rastreabilidade.</p>
-              <span class="service__tags mono">Workflows · Jobs · Conciliação</span>
+              <h3 class="service__title">Automation</h3>
+              <p class="service__text">Routines, reconciliations and workflows that depend on spreadsheets and manual work start running on their own, with full traceability.</p>
+              <span class="service__tags mono">Workflows · Jobs · Reconciliation</span>
               <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
             </a>
           </li>
           <li class="service">
-            <a class="service__link" href="#contato" data-service="Testes e performance">
+            <a class="service__link" href="#contact" data-service="Performance and testing">
               <span class="service__index mono">08</span>
-              <h3 class="service__title">Testes e performance</h3>
-              <p class="service__text">Testes de carga e estresse com k6, análise de latência e gargalos, e testes automatizados para mudar sem medo.</p>
-              <span class="service__tags mono">LLMs · RAG · Agentes</span>
+              <h3 class="service__title">Testing and performance</h3>
+              <p class="service__text">Load and stress testing with k6, latency and bottleneck analysis, and automated tests so you can change code without fear.</p>
+              <span class="service__tags mono">k6 · Jest · CI</span>
               <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
             </a>
           </li>
@@ -253,17 +259,17 @@
     </section>
 
     <!-- ============ SOLUÇÕES ============ -->
-    <section class="section section--dark solutions" id="solucoes" data-theme="dark" aria-labelledby="solucoes-title">
+    <section class="section section--dark solutions" id="solutions" data-theme="dark" aria-labelledby="solutions-title">
       <div class="wrap">
         <header class="section-head section-head--split">
-          <p class="section-head__label mono"><span>03</span>Soluções</p>
-          <h2 class="section-head__title" id="solucoes-title">Problemas de negócio que a tecnologia <em>resolve bem.</em></h2>
-          <p class="section-head__lead">Alguns cenários em que costumo atuar. Se o seu desafio for parecido, a conversa começa por ele, não pela ferramenta.</p>
+          <p class="section-head__label mono"><span>03</span>Solutions</p>
+          <h2 class="section-head__title" id="solutions-title">Business problems that technology <em>solves well.</em></h2>
+          <p class="section-head__lead">Some scenarios I usually work on. If your challenge looks similar, the conversation starts with it, not with the tool.</p>
         </header>
 
         <div class="solution-grid">
           <article class="solution">
-            <p class="solution__problem mono"><span>Problema</span>A operação vive em planilhas</p>
+            <p class="solution__problem mono"><span>Problem</span>Operations run on spreadsheets</p>
             <svg class="solution__visual" viewBox="0 0 240 80" aria-hidden="true" focusable="false">
 <rect class="d-muted" x="8" y="18" width="18" height="12"/><rect class="d-muted" x="30" y="18" width="18" height="12"/><rect class="d-muted" x="52" y="18" width="18" height="12"/>
 <rect class="d-muted" x="8" y="34" width="18" height="12"/><rect class="d-muted" x="30" y="34" width="18" height="12"/><rect class="d-muted" x="52" y="34" width="18" height="12"/>
@@ -271,42 +277,42 @@
 <path class="d-line" d="M78 40H160"/><path class="d-pulse" d="M78 40H160"/>
 <rect class="d-strong" x="168" y="12" width="56" height="56"/><path class="d-line" d="M168 26h56M180 38h32M180 48h24"/>
             </svg>
-            <h3 class="solution__title">Processos críticos centralizados em um sistema único</h3>
-            <p class="solution__text">Transformo controles espalhados em um sistema com permissões, histórico e regras validadas, sem perder a flexibilidade que a equipe já tinha.</p>
+            <h3 class="solution__title">Critical processes centralized in one system</h3>
+            <p class="solution__text">I turn scattered controls into one system with permissions, history and validated rules, without losing the flexibility your team already had.</p>
           </article>
           <article class="solution">
-            <p class="solution__problem mono"><span>Problema</span>Sistema legado trava a evolução</p>
+            <p class="solution__problem mono"><span>Problem</span>A legacy system blocks progress</p>
             <svg class="solution__visual" viewBox="0 0 240 80" aria-hidden="true" focusable="false">
 <rect class="d-dash" x="8" y="12" width="76" height="56"/><rect class="d-muted" x="16" y="20" width="26" height="18"/><rect class="d-muted" x="16" y="44" width="26" height="16"/><rect class="d-muted" x="50" y="20" width="26" height="40"/>
 <path class="d-line" d="M84 40H150"/><path class="d-pulse" d="M84 40H150"/>
 <rect class="d-strong" x="158" y="12" width="26" height="24"/><rect class="d-strong" x="190" y="12" width="26" height="24"/><rect class="d-strong" x="158" y="44" width="26" height="24"/><rect class="d-dash" x="190" y="44" width="26" height="24"/>
             </svg>
-            <h3 class="solution__title">Modernização gradual, sem parar a empresa</h3>
-            <p class="solution__text">Isolo módulos, crio APIs ao redor do legado e migro por partes, com testes que garantem o comportamento atual.</p>
+            <h3 class="solution__title">Gradual modernization, without stopping the business</h3>
+            <p class="solution__text">I isolate modules, wrap the legacy code in APIs and migrate piece by piece, with tests that lock in current behavior.</p>
           </article>
           <article class="solution">
-            <p class="solution__problem mono"><span>Problema</span>Ferramentas que não conversam</p>
+            <p class="solution__problem mono"><span>Problem</span>Tools that don't talk to each other</p>
             <svg class="solution__visual" viewBox="0 0 240 80" aria-hidden="true" focusable="false">
 <circle class="d-strong" cx="120" cy="40" r="12"/><circle class="d-fill" cx="120" cy="40" r="3"/>
 <circle class="d-line" cx="36" cy="16" r="7"/><circle class="d-line" cx="36" cy="64" r="7"/><circle class="d-line" cx="204" cy="16" r="7"/><circle class="d-line" cx="204" cy="64" r="7"/>
 <path class="d-line" d="M43 19 108 36M43 61 108 44M197 19 132 36M197 61 132 44"/>
 <path class="d-pulse" d="M43 19 108 36"/><path class="d-pulse d-pulse--b" d="M132 44 197 61"/><path class="d-pulse d-pulse--c" d="M43 61 108 44"/>
             </svg>
-            <h3 class="solution__title">Dados integrados e consistentes entre sistemas</h3>
-            <p class="solution__text">Integrações orientadas a eventos entre ERP, CRM, e-commerce e financeiro, com monitoramento e reprocessamento de falhas.</p>
+            <h3 class="solution__title">Integrated, consistent data across systems</h3>
+            <p class="solution__text">Event-driven integrations between ERP, CRM, e-commerce and finance, with monitoring and failure reprocessing.</p>
           </article>
           <article class="solution">
-            <p class="solution__problem mono"><span>Problema</span>Trabalho manual e repetitivo</p>
+            <p class="solution__problem mono"><span>Problem</span>Manual, repetitive work</p>
             <svg class="solution__visual" viewBox="0 0 240 80" aria-hidden="true" focusable="false">
 <circle class="d-line" cx="64" cy="40" r="26"/><circle class="d-orbit" cx="64" cy="40" r="26" pathLength="100"/>
 <path class="d-line" d="M98 40H150"/><path class="d-pulse" d="M98 40H150"/>
 <rect class="d-strong" x="158" y="20" width="62" height="40"/><path class="d-check" d="M176 40l8 8 18-16"/>
             </svg>
-            <h3 class="solution__title">Automação de rotinas com rastreabilidade</h3>
-            <p class="solution__text">Conciliações, emissão de documentos, cobranças e relatórios executados automaticamente, com alertas quando algo foge do esperado.</p>
+            <h3 class="solution__title">Automated routines with traceability</h3>
+            <p class="solution__text">Reconciliations, document issuing, billing and reports run automatically, with alerts when something goes off track.</p>
           </article>
           <article class="solution">
-            <p class="solution__problem mono"><span>Problema</span>O sistema fica lento quando cresce</p>
+            <p class="solution__problem mono"><span>Problem</span>The system slows down as it grows</p>
             <svg class="solution__visual" viewBox="0 0 240 80" aria-hidden="true" focusable="false">
 <rect class="d-muted" x="8" y="12" width="40" height="52"/><rect class="d-line" x="16" y="20" width="40" height="52"/>
 <path class="d-line" d="M24 34h24M24 44h24M24 54h16"/>
@@ -315,11 +321,11 @@
 <path class="d-line" d="M144 46H164"/>
 <path class="d-strong" d="M168 24h56v44h-56z"/><path class="d-line" d="M178 36h36M178 46h28M178 56h20"/>
             </svg>
-            <h3 class="solution__title">APIs rápidas e previsíveis sob carga</h3>
-            <p class="solution__text">Meço com testes de carga, encontro o gargalo e resolvo com consultas, cache e processamento assíncrono em filas.</p>
+            <h3 class="solution__title">Fast, predictable APIs under load</h3>
+            <p class="solution__text">I measure with load tests, find the bottleneck and fix it with better queries, caching and asynchronous queue processing.</p>
           </article>
           <article class="solution">
-            <p class="solution__problem mono"><span>Problema</span>Uma ideia de produto parada no papel</p>
+            <p class="solution__problem mono"><span>Problem</span>A product idea stuck on paper</p>
             <svg class="solution__visual" viewBox="0 0 240 80" aria-hidden="true" focusable="false">
 <circle class="d-fill" cx="20" cy="56" r="4"/><path class="d-line" d="M24 56H52"/>
 <rect class="d-line" x="56" y="40" width="32" height="28"/><path class="d-line" d="M88 54H112"/>
@@ -327,8 +333,8 @@
 <rect class="d-strong" x="176" y="12" width="52" height="56"/><path class="d-line" d="M176 24h52"/>
 <path class="d-pulse" d="M24 56H52"/><path class="d-pulse d-pulse--b" d="M88 54H112"/><path class="d-pulse d-pulse--c" d="M156 48H172"/>
             </svg>
-            <h3 class="solution__title">Do conceito ao produto digital em produção</h3>
-            <p class="solution__text">Defino o escopo essencial, valido com usuários reais e lanço uma primeira versão sólida, pronta para crescer.</p>
+            <h3 class="solution__title">From concept to a digital product in production</h3>
+            <p class="solution__text">I define the essential scope, validate it with real users and ship a solid first version, ready to grow.</p>
           </article>
         </div>
       </div>
@@ -336,31 +342,31 @@
 
 
     <!-- ============ PROCESSO ============ -->
-    <section class="section section--muted process" id="processo" aria-labelledby="processo-title">
+    <section class="section section--muted process" id="process" aria-labelledby="process-title">
       <div class="wrap">
         <header class="section-head section-head--split">
-          <p class="section-head__label mono"><span>04</span>Processo</p>
-          <h2 class="section-head__title" id="processo-title">Cinco etapas, <em>nenhuma surpresa.</em></h2>
-          <p class="section-head__lead">Um processo claro, com entregas curtas e pontos de decisão definidos. Você sabe o que está sendo feito, por quê e quando.</p>
+          <p class="section-head__label mono"><span>04</span>Process</p>
+          <h2 class="section-head__title" id="process-title">Five steps, <em>no surprises.</em></h2>
+          <p class="section-head__lead">A clear process with short deliveries and defined decision points. You know what is being done, why and when.</p>
         </header>
 
         <div class="process__body" data-process>
-          <div class="process__rail" role="tablist" aria-label="Etapas do processo">
+          <div class="process__rail" role="tablist" aria-label="Process steps">
             <span class="process__progress" aria-hidden="true" data-process-progress></span>
             <button class="step" role="tab" id="step-tab-1" aria-controls="step-panel-1" aria-selected="true" tabindex="0">
-              <span class="step__index mono">01</span><span class="step__name">Descoberta</span>
+              <span class="step__index mono">01</span><span class="step__name">Discovery</span>
             </button>
             <button class="step" role="tab" id="step-tab-2" aria-controls="step-panel-2" aria-selected="false" tabindex="-1">
-              <span class="step__index mono">02</span><span class="step__name">Planejamento</span>
+              <span class="step__index mono">02</span><span class="step__name">Planning</span>
             </button>
             <button class="step" role="tab" id="step-tab-3" aria-controls="step-panel-3" aria-selected="false" tabindex="-1">
-              <span class="step__index mono">03</span><span class="step__name">Desenvolvimento</span>
+              <span class="step__index mono">03</span><span class="step__name">Development</span>
             </button>
             <button class="step" role="tab" id="step-tab-4" aria-controls="step-panel-4" aria-selected="false" tabindex="-1">
-              <span class="step__index mono">04</span><span class="step__name">Entrega</span>
+              <span class="step__index mono">04</span><span class="step__name">Delivery</span>
             </button>
             <button class="step" role="tab" id="step-tab-5" aria-controls="step-panel-5" aria-selected="false" tabindex="-1">
-              <span class="step__index mono">05</span><span class="step__name">Evolução</span>
+              <span class="step__index mono">05</span><span class="step__name">Evolution</span>
             </button>
           </div>
 
@@ -369,53 +375,53 @@
               <circle class="cycle__track" cx="200" cy="200" r="150"/>
               <circle class="cycle__progress" cx="200" cy="200" r="150" pathLength="100" transform="rotate(-90 200 200)" data-cycle-progress/>
               <circle class="cycle__inner" cx="200" cy="200" r="104"/>
-              <g class="cycle__node" data-node="0"><circle class="cycle__halo" cx="200.0" cy="50.0" r="16"/><circle class="cycle__dot" cx="200.0" cy="50.0" r="7"/><text class="cycle__label" x="200.0" y="24.0" text-anchor="middle">Descoberta</text></g><g class="cycle__node" data-node="1"><circle class="cycle__halo" cx="342.7" cy="153.6" r="16"/><circle class="cycle__dot" cx="342.7" cy="153.6" r="7"/><text class="cycle__label" x="371.2" y="148.4" text-anchor="start">Planejamento</text></g><g class="cycle__node" data-node="2"><circle class="cycle__halo" cx="288.2" cy="321.4" r="16"/><circle class="cycle__dot" cx="288.2" cy="321.4" r="7"/><text class="cycle__label" x="305.8" y="349.6" text-anchor="start">Desenvolvimento</text></g><g class="cycle__node" data-node="3"><circle class="cycle__halo" cx="111.8" cy="321.4" r="16"/><circle class="cycle__dot" cx="111.8" cy="321.4" r="7"/><text class="cycle__label" x="94.2" y="349.6" text-anchor="end">Entrega</text></g><g class="cycle__node" data-node="4"><circle class="cycle__halo" cx="57.3" cy="153.6" r="16"/><circle class="cycle__dot" cx="57.3" cy="153.6" r="7"/><text class="cycle__label" x="28.8" y="148.4" text-anchor="end">Evolução</text></g>
+              <g class="cycle__node" data-node="0"><circle class="cycle__halo" cx="200.0" cy="50.0" r="16"/><circle class="cycle__dot" cx="200.0" cy="50.0" r="7"/><text class="cycle__label" x="200.0" y="24.0" text-anchor="middle">Discovery</text></g><g class="cycle__node" data-node="1"><circle class="cycle__halo" cx="342.7" cy="153.6" r="16"/><circle class="cycle__dot" cx="342.7" cy="153.6" r="7"/><text class="cycle__label" x="371.2" y="148.4" text-anchor="start">Planning</text></g><g class="cycle__node" data-node="2"><circle class="cycle__halo" cx="288.2" cy="321.4" r="16"/><circle class="cycle__dot" cx="288.2" cy="321.4" r="7"/><text class="cycle__label" x="305.8" y="349.6" text-anchor="start">Development</text></g><g class="cycle__node" data-node="3"><circle class="cycle__halo" cx="111.8" cy="321.4" r="16"/><circle class="cycle__dot" cx="111.8" cy="321.4" r="7"/><text class="cycle__label" x="94.2" y="349.6" text-anchor="end">Delivery</text></g><g class="cycle__node" data-node="4"><circle class="cycle__halo" cx="57.3" cy="153.6" r="16"/><circle class="cycle__dot" cx="57.3" cy="153.6" r="7"/><text class="cycle__label" x="28.8" y="148.4" text-anchor="end">Evolution</text></g>
               <text class="cycle__num" x="200" y="232" text-anchor="middle" data-cycle-num>01</text>
             </svg>
           </div>
           <div class="process__panels">
             <div class="step-panel" role="tabpanel" id="step-panel-1" aria-labelledby="step-tab-1">
               <div class="step-panel__content">
-                <h3 class="step-panel__title">Descoberta</h3>
-                <p class="step-panel__text">Entrevisto quem usa e quem decide, mapeio processos, sistemas existentes e restrições. O objetivo é entender o problema com precisão antes de propor qualquer solução.</p>
-                <ul class="step-panel__list mono" aria-label="Resultados da etapa">
-                  <li>Mapa do processo atual</li><li>Objetivos e critérios de sucesso</li><li>Riscos e premissas</li>
+                <h3 class="step-panel__title">Discovery</h3>
+                <p class="step-panel__text">I talk to the people who use the system and the people who decide, and map processes, existing systems and constraints. The goal is to understand the problem precisely before proposing any solution.</p>
+                <ul class="step-panel__list mono" aria-label="Step outcomes">
+                  <li>Current process map</li><li>Goals and success criteria</li><li>Risks and assumptions</li>
                 </ul>
               </div>
             </div>
             <div class="step-panel" role="tabpanel" id="step-panel-2" aria-labelledby="step-tab-2" hidden>
               <div class="step-panel__content">
-                <h3 class="step-panel__title">Planejamento</h3>
-                <p class="step-panel__text">Definimos arquitetura, escopo da primeira versão, cronograma e investimento. Tudo registrado por escrito, com prioridades claras e o que fica para depois.</p>
-                <ul class="step-panel__list mono" aria-label="Resultados da etapa">
-                  <li>Arquitetura proposta</li><li>Escopo e roadmap</li><li>Proposta com prazos e custos</li>
+                <h3 class="step-panel__title">Planning</h3>
+                <p class="step-panel__text">I define the architecture, first version scope, timeline and budget. Everything in writing, with clear priorities and what is left for later.</p>
+                <ul class="step-panel__list mono" aria-label="Step outcomes">
+                  <li>Proposed architecture</li><li>Scope and roadmap</li><li>Proposal with timeline and costs</li>
                 </ul>
               </div>
             </div>
             <div class="step-panel" role="tabpanel" id="step-panel-3" aria-labelledby="step-tab-3" hidden>
               <div class="step-panel__content">
-                <h3 class="step-panel__title">Desenvolvimento</h3>
-                <p class="step-panel__text">Ciclos curtos com entregas demonstráveis em ambiente de testes. Revisão de código, testes automatizados e integração contínua desde o primeiro dia.</p>
-                <ul class="step-panel__list mono" aria-label="Resultados da etapa">
-                  <li>Entregas quinzenais testáveis</li><li>Code review e testes</li><li>Pipeline de CI/CD</li>
+                <h3 class="step-panel__title">Development</h3>
+                <p class="step-panel__text">Short cycles with demoable deliveries in a staging environment. Code review, automated tests and continuous integration from day one.</p>
+                <ul class="step-panel__list mono" aria-label="Step outcomes">
+                  <li>Testable biweekly deliveries</li><li>Code review and tests</li><li>CI/CD pipeline</li>
                 </ul>
               </div>
             </div>
             <div class="step-panel" role="tabpanel" id="step-panel-4" aria-labelledby="step-tab-4" hidden>
               <div class="step-panel__content">
-                <h3 class="step-panel__title">Entrega</h3>
-                <p class="step-panel__text">Publicação planejada, migração de dados quando necessário e acompanhamento próximo nos primeiros dias. Sua equipe recebe treinamento e documentação.</p>
-                <ul class="step-panel__list mono" aria-label="Resultados da etapa">
-                  <li>Go-live assistido</li><li>Documentação técnica e de uso</li><li>Repositório e acessos transferidos</li>
+                <h3 class="step-panel__title">Delivery</h3>
+                <p class="step-panel__text">Planned release, data migration when needed and close follow-up in the first days. Your team gets training and documentation.</p>
+                <ul class="step-panel__list mono" aria-label="Step outcomes">
+                  <li>Assisted go-live</li><li>Technical and user docs</li><li>Repository and access handed over</li>
                 </ul>
               </div>
             </div>
             <div class="step-panel" role="tabpanel" id="step-panel-5" aria-labelledby="step-tab-5" hidden>
               <div class="step-panel__content">
-                <h3 class="step-panel__title">Evolução</h3>
-                <p class="step-panel__text">Software em produção é um organismo vivo. Monitoro, corrijo, otimizo e evoluo o produto a partir de dados de uso e das novas necessidades do negócio.</p>
-                <ul class="step-panel__list mono" aria-label="Resultados da etapa">
-                  <li>Monitoramento e alertas</li><li>Manutenção contínua</li><li>Roadmap de evolução</li>
+                <h3 class="step-panel__title">Evolution</h3>
+                <p class="step-panel__text">Software in production is a living thing. I monitor, fix, optimize and evolve the product based on usage data and new business needs.</p>
+                <ul class="step-panel__list mono" aria-label="Step outcomes">
+                  <li>Monitoring and alerts</li><li>Ongoing maintenance</li><li>Evolution roadmap</li>
                 </ul>
               </div>
             </div>
@@ -425,48 +431,48 @@
     </section>
 
     <!-- ============ DIFERENCIAIS ============ -->
-    <section class="section section--dark values" id="diferenciais" data-theme="dark" aria-labelledby="diferenciais-title">
+    <section class="section section--dark values" id="principles" data-theme="dark" aria-labelledby="principles-title">
       <div class="wrap values__grid">
         <header class="values__head">
-          <p class="section-head__label mono"><span>05</span>Diferenciais</p>
-          <h2 class="section-head__title" id="diferenciais-title">O que não <em>negocio</em> em nenhum projeto.</h2>
-          <p class="section-head__lead">Independentemente do tamanho ou do prazo, estes compromissos fazem parte de tudo o que entrego.</p>
+          <p class="section-head__label mono"><span>05</span>Principles</p>
+          <h2 class="section-head__title" id="principles-title">What I <em>never compromise</em> on.</h2>
+          <p class="section-head__lead">Whatever the size or deadline, these commitments are part of everything I deliver.</p>
         </header>
 
         <ol class="value-list">
           <li class="value">
             <span class="value__index mono">01</span>
             <div>
-              <h3 class="value__title">Qualidade de código</h3>
-              <p class="value__text">Código legível, revisado e coberto por testes. Padrões consistentes que permitem que qualquer desenvolvedor entenda e evolua o sistema.</p>
+              <h3 class="value__title">Code quality</h3>
+              <p class="value__text">Readable, reviewed, tested code. Consistent patterns so any developer can understand and evolve the system.</p>
             </div>
           </li>
           <li class="value">
             <span class="value__index mono">02</span>
             <div>
-              <h3 class="value__title">Arquitetura escalável</h3>
-              <p class="value__text">Estruturas pensadas para crescer em usuários, dados e funcionalidades, sem complexidade antecipada e sem reescritas inesperadas.</p>
+              <h3 class="value__title">Scalable architecture</h3>
+              <p class="value__text">Structures designed to grow in users, data and features, without premature complexity or unexpected rewrites.</p>
             </div>
           </li>
           <li class="value">
             <span class="value__index mono">03</span>
             <div>
-              <h3 class="value__title">Segurança desde o início</h3>
-              <p class="value__text">Autenticação robusta, controle de acesso, criptografia, dependências auditadas e adequação à LGPD tratados como requisito, não como etapa final.</p>
+              <h3 class="value__title">Security from the start</h3>
+              <p class="value__text">Strong authentication, access control, encryption, audited dependencies and data protection compliance treated as requirements, not a final step.</p>
             </div>
           </li>
           <li class="value">
             <span class="value__index mono">04</span>
             <div>
-              <h3 class="value__title">Performance medida</h3>
-              <p class="value__text">Interfaces rápidas, consultas otimizadas e infraestrutura dimensionada com base em métricas reais, não em suposições.</p>
+              <h3 class="value__title">Measured performance</h3>
+              <p class="value__text">Fast interfaces, optimized queries and infrastructure sized from real metrics, not assumptions.</p>
             </div>
           </li>
           <li class="value">
             <span class="value__index mono">05</span>
             <div>
-              <h3 class="value__title">Parceria de longo prazo</h3>
-              <p class="value__text">Permaneço após o lançamento. Conheço o seu sistema e o seu negócio, e isso torna cada nova evolução mais rápida e segura.</p>
+              <h3 class="value__title">Long-term partnership</h3>
+              <p class="value__text">I stay after launch. I know your system and your business, which makes every new change faster and safer.</p>
             </div>
           </li>
         </ol>
@@ -474,17 +480,17 @@
     </section>
 
     <!-- ============ CONTATO ============ -->
-    <section class="section contact" id="contato" aria-labelledby="contato-title">
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap contact__grid">
         <div class="contact__intro">
-          <p class="section-head__label mono"><span>06</span>Contato</p>
-          <h2 class="contact__title" id="contato-title">Vamos conversar sobre o <em>seu projeto.</em></h2>
-          <p class="contact__lead">Conte o que você precisa construir ou resolver. Respondo com perguntas objetivas e, se fizer sentido, marco uma conversa para entender os detalhes.</p>
+          <p class="section-head__label mono"><span>06</span>Contact</p>
+          <h2 class="contact__title" id="contact-title">Let's talk about <em>your project.</em></h2>
+          <p class="contact__lead">Tell me what you need to build or fix. I'll reply with focused questions and, if it makes sense, set up a call to go over the details.</p>
 
           <dl class="channels">
             <div class="channels__item">
-              <dt class="mono">E-mail</dt>
-              <dd><a class="link" href="mailto:contato@seudominio.com.br">contato@seudominio.com.br</a></dd>
+              <dt class="mono">Email</dt>
+              <dd><a class="link" href="mailto:contact@yourdomain.com">contact@yourdomain.com</a></dd>
             </div>
             <div class="channels__item">
               <dt class="mono">LinkedIn</dt>
@@ -495,60 +501,60 @@
               <dd><a class="link" href="https://github.com/AlexandreOsovski" target="_blank" rel="noopener">github.com/AlexandreOsovski</a></dd>
             </div>
             <div class="channels__item">
-              <dt class="mono">Local</dt>
-              <dd>Curitiba/PR · remoto para todo o Brasil</dd>
+              <dt class="mono">Based in</dt>
+              <dd>Curitiba, Brazil · working remotely worldwide</dd>
             </div>
             <div class="channels__item">
-              <dt class="mono">Resposta</dt>
-              <dd>Em até um dia útil</dd>
+              <dt class="mono">Languages</dt>
+              <dd>English and Portuguese</dd>
             </div>
           </dl>
         </div>
 
         <form class="form" data-form novalidate aria-describedby="form-note">
           <fieldset class="form__fieldset">
-            <legend class="form__legend mono">Tipo de projeto</legend>
+            <legend class="form__legend mono">Project type</legend>
             <div class="chips">
-              <label class="chip"><input type="radio" name="tipo" value="Sistema sob medida" checked><span>Sistema sob medida</span></label>
-              <label class="chip"><input type="radio" name="tipo" value="Aplicação web"><span>Aplicação web</span></label>
-              <label class="chip"><input type="radio" name="tipo" value="Backend para apps"><span>Backend para apps</span></label>
-              <label class="chip"><input type="radio" name="tipo" value="APIs e integrações"><span>APIs e integrações</span></label>
-              <label class="chip"><input type="radio" name="tipo" value="Performance e testes"><span>Performance e testes</span></label>
-              <label class="chip"><input type="radio" name="tipo" value="Outro"><span>Outro</span></label>
+              <label class="chip"><input type="radio" name="tipo" value="Custom system" checked><span>Custom system</span></label>
+              <label class="chip"><input type="radio" name="tipo" value="Web application"><span>Web application</span></label>
+              <label class="chip"><input type="radio" name="tipo" value="Backend for apps"><span>Backend for apps</span></label>
+              <label class="chip"><input type="radio" name="tipo" value="APIs and integrations"><span>APIs and integrations</span></label>
+              <label class="chip"><input type="radio" name="tipo" value="Performance and testing"><span>Performance and testing</span></label>
+              <label class="chip"><input type="radio" name="tipo" value="Other"><span>Other</span></label>
             </div>
           </fieldset>
 
           <div class="form__row">
             <div class="field">
-              <label class="field__label" for="f-nome">Nome</label>
+              <label class="field__label" for="f-nome">Name</label>
               <input class="field__input" id="f-nome" name="nome" type="text" autocomplete="name" required minlength="2" aria-describedby="f-nome-err">
               <p class="field__error" id="f-nome-err" aria-live="polite"></p>
             </div>
             <div class="field">
-              <label class="field__label" for="f-email">E-mail</label>
+              <label class="field__label" for="f-email">Email</label>
               <input class="field__input" id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-err">
               <p class="field__error" id="f-email-err" aria-live="polite"></p>
             </div>
           </div>
 
           <div class="field">
-            <label class="field__label" for="f-empresa">Empresa <span class="field__opt">(opcional)</span></label>
+            <label class="field__label" for="f-empresa">Company <span class="field__opt">(optional)</span></label>
             <input class="field__input" id="f-empresa" name="empresa" type="text" autocomplete="organization">
           </div>
 
           <div class="field">
-            <label class="field__label" for="f-msg">Sobre o projeto</label>
+            <label class="field__label" for="f-msg">About the project</label>
             <textarea class="field__input field__input--area" id="f-msg" name="mensagem" rows="4" required minlength="20" aria-describedby="f-msg-err f-msg-count"></textarea>
             <div class="field__meta">
               <p class="field__error" id="f-msg-err" aria-live="polite"></p>
-              <p class="field__count mono" id="f-msg-count" data-count>0 / 20 mínimo</p>
+              <p class="field__count mono" id="f-msg-count" data-count>0 / 20 minimum</p>
             </div>
           </div>
 
           <div class="form__foot">
-            <p class="form__note" id="form-note">Seus dados são usados apenas para responder a este contato.</p>
+            <p class="form__note" id="form-note">Your details are only used to reply to this message.</p>
             <button class="btn btn--dark" type="submit" data-submit>
-              <span>Enviar mensagem</span>
+              <span>Send message</span>
               <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
             </button>
           </div>
@@ -563,16 +569,16 @@
   <footer class="footer section--dark" data-theme="dark">
     <div class="wrap">
       <div class="footer__top">
-        <p class="footer__statement">Engenharia de software com <em>clareza,</em> do primeiro esboço à produção.</p>
-        <a class="btn btn--light" href="#contato">
-          <span>Iniciar um projeto</span>
+        <p class="footer__statement">Software engineering with <em>clarity,</em> from first sketch to production.</p>
+        <a class="btn btn--light" href="#contact">
+          <span>Start a project</span>
           <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
         </a>
       </div>
 
       <div class="footer__cols">
         <div class="footer__col footer__col--brand">
-          <a class="brand" href="#topo" aria-label="Alexandre Osovski — voltar ao topo">
+          <a class="brand" href="#top" aria-label="Alexandre Osovski, back to top">
             <svg class="brand__mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false">
               <rect x="1" y="1" width="30" height="30" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
               <path d="M9 23V9h14" fill="none" stroke="currentColor" stroke-width="1.5"/>
@@ -580,44 +586,45 @@
             </svg>
             <span class="brand__name">Alexandre Osovski</span>
           </a>
-          <p class="footer__about">Backend engineer. APIs, microsserviços, arquitetura orientada a eventos e modernização de sistemas legados.</p>
+          <p class="footer__about">Backend engineer. APIs, microservices, event-driven architecture and legacy system modernization.</p>
         </div>
-        <nav class="footer__col" aria-label="Navegação do rodapé">
-          <h2 class="footer__title mono">Navegação</h2>
+        <nav class="footer__col" aria-label="Footer navigation">
+          <h2 class="footer__title mono">Navigation</h2>
           <ul>
-            <li><a href="#sobre">Sobre</a></li>
-            <li><a href="#servicos">Serviços</a></li>
-            <li><a href="#solucoes">Soluções</a></li>
-            <li><a href="#processo">Processo</a></li>
-            <li><a href="#diferenciais">Diferenciais</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#solutions">Solutions</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#principles">Principles</a></li>
           </ul>
         </nav>
         <div class="footer__col">
-          <h2 class="footer__title mono">Serviços</h2>
+          <h2 class="footer__title mono">Services</h2>
           <ul>
-            <li><a href="#servicos">Sistemas sob medida</a></li>
-            <li><a href="#servicos">Aplicações web e backend para apps</a></li>
-            <li><a href="#servicos">APIs e microsserviços</a></li>
-            <li><a href="#servicos">Integrações e automações</a></li>
-            <li><a href="#servicos">Testes e performance</a></li>
+            <li><a href="#services">Custom systems</a></li>
+            <li><a href="#services">Web apps and backend for apps</a></li>
+            <li><a href="#services">APIs and microservices</a></li>
+            <li><a href="#services">Integrations and automation</a></li>
+            <li><a href="#services">Testing and performance</a></li>
           </ul>
         </div>
         <div class="footer__col">
-          <h2 class="footer__title mono">Contato</h2>
+          <h2 class="footer__title mono">Contact</h2>
           <ul>
-            <li><a href="mailto:contato@seudominio.com.br">contato@seudominio.com.br</a></li>
-            <li><a href="#contato">Formulário de contato</a></li>
+            <li><a href="mailto:contact@yourdomain.com">contact@yourdomain.com</a></li>
+            <li><a href="#contact">Contact form</a></li>
             <li><a href="https://www.linkedin.com/in/alexandre-valente-osovski" target="_blank" rel="noopener">LinkedIn</a></li>
             <li><a href="https://github.com/AlexandreOsovski" target="_blank" rel="noopener">GitHub</a></li>
-            <li><span>Curitiba/PR · remoto</span></li>
+            <li><span>Curitiba, Brazil · remote</span></li>
           </ul>
         </div>
       </div>
 
       <div class="footer__bottom mono">
-        <p>© <span data-year>2026</span> Alexandre Osovski. Todos os direitos reservados.</p>
+        <p>© <span data-year>2026</span> Alexandre Osovski. All rights reserved.</p>
         <div class="footer__links">
-          <a class="footer__top-link" href="#topo">Voltar ao topo ↑</a>
+          <a class="footer__top-link" href="pt/" hreflang="pt-BR" lang="pt-BR">Versão em português</a>
+          <a class="footer__top-link" href="#top">Back to top ↑</a>
         </div>
       </div>
     </div>

@@ -1,3 +1,5 @@
+import { t } from './i18n.js';
+
 /**
  * Menu de tela cheia para tablet e celular.
  * Acessível: aria-expanded, Esc fecha, foco preso no menu enquanto aberto.
@@ -13,7 +15,7 @@ export function initMenu() {
   const setOpen = (value) => {
     open = value;
     toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    toggle.setAttribute('aria-label', open ? t.menuClose : t.menuOpen);
     document.body.classList.toggle('is-locked', open);
     document.querySelector('[data-header]')?.classList.toggle('is-dark', open);
 

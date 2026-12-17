@@ -5,26 +5,17 @@
  * - Sem endpoint configurado, abre o cliente de e-mail com a mensagem já preenchida.
  * - Links de serviço com [data-service] pré-selecionam o tipo de projeto.
  */
+import { t } from './i18n.js';
+
 const CONTACT_EMAIL = 'contato@seudominio.com.br';
 const MIN_MESSAGE = 20;
 
-const SERVICE_TO_TYPE = {
-  'Sistemas sob medida': 'Sistema sob medida',
-  'Aplicação web': 'Aplicação web',
-  'Backend para apps': 'Backend para apps',
-  APIs: 'APIs e integrações',
-  'Microsserviços': 'APIs e integrações',
-  'Integrações': 'APIs e integrações',
-  'Automações': 'APIs e integrações',
-  'Testes e performance': 'Performance e testes',
-};
-
 const rules = {
-  nome: (v) => (v.trim().length >= 2 ? '' : 'Informe seu nome.'),
-  email: (v) => (/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) ? '' : 'Informe um e-mail válido.'),
+  nome: (v) => (v.trim().length >= 2 ? '' : t.name),
+  email: (v) => (/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) ? '' : t.email),
   mensagem: (v) => (v.trim().length >= MIN_MESSAGE
     ? ''
-    : `Conte um pouco mais sobre o projeto (mínimo de ${MIN_MESSAGE} caracteres).`),
+    : t.message(MIN_MESSAGE)),
 };
 
 export function initForm() {
@@ -56,7 +47,7 @@ export function initForm() {
 
   const updateCount = () => {
     const n = message.value.trim().length;
-    counter.textContent = n >= MIN_MESSAGE ? `${n} caracteres` : `${n} / ${MIN_MESSAGE} mínimo`;
+    counter.textContent = n >= MIN_MESSAGE ? t.count(n) : t.countMin(n, MIN_MESSAGE);
     counter.classList.toggle('is-ok', n >= MIN_MESSAGE);
   };
   message.addEventListener('input', updateCount);
@@ -65,7 +56,7 @@ export function initForm() {
   // Pré-seleção a partir dos cards de serviço.
   document.querySelectorAll('[data-service]').forEach((link) => {
     link.addEventListener('click', () => {
-      const type = SERVICE_TO_TYPE[link.dataset.service];
+      const type = link.dataset.service;
       const radio = type && form.querySelector(`input[name="tipo"][value="${type}"]`);
       if (radio) radio.checked = true;
     });
@@ -91,22 +82,22 @@ export function initForm() {
     const endpoint = form.dataset.endpoint;
 
     if (!endpoint) {
-      const subject = `Novo projeto: ${data.tipo}`;
+      const subject = t.subject(data.tipo);
       const body = [
-        `Nome: ${data.nome}`,
-        `E-mail: ${data.email}`,
-        data.empresa ? `Empresa: ${data.empresa}` : null,
-        `Tipo de projeto: ${data.tipo}`,
+        `${t.body.name}: ${data.nome}`,
+        `${t.body.email}: ${data.email}`,
+        data.empresa ? `${t.body.company}: ${data.empresa}` : null,
+        `${t.body.type}: ${data.tipo}`,
         '',
         data.mensagem,
       ].filter((line) => line !== null).join('\n');
       window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-      setStatus('Abrimos seu aplicativo de e-mail com a mensagem pronta. Se nada acontecer, escreva para ' + CONTACT_EMAIL + '.', 'success');
+      setStatus(t.mailto(CONTACT_EMAIL), 'success');
       return;
     }
 
     submit.disabled = true;
-    submit.querySelector('span').textContent = 'Enviando…';
+    submit.querySelector('span').textContent = t.sending;
     try {
       const response = await fetch(endpoint, {
         method: 'POST',
@@ -116,12 +107,12 @@ export function initForm() {
       if (!response.ok) throw new Error(String(response.status));
       form.reset();
       updateCount();
-      setStatus('Mensagem enviada. Respondemos em até um dia útil.', 'success');
+      setStatus(t.sent, 'success');
     } catch {
-      setStatus(`Não foi possível enviar agora. Tente novamente ou escreva para ${CONTACT_EMAIL}.`, 'error');
+      setStatus(t.failed(CONTACT_EMAIL), 'error');
     } finally {
       submit.disabled = false;
-      submit.querySelector('span').textContent = 'Enviar mensagem';
+      submit.querySelector('span').textContent = t.submit;
     }
   });
 }

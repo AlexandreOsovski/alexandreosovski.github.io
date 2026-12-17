@@ -15,7 +15,8 @@ Os scripts usam ES modules, então abra via servidor HTTP (não por `file://`).
 ## Estrutura
 
 ```
-index.html            # todas as seções (hero, sobre, serviços, soluções, processo, diferenciais, contato, footer)
+index.html            # versão em inglês (principal)
+pt/index.html         # versão em português
 css/main.css          # tokens → base → layout → componentes → seções → movimento → responsivo (BEM)
 js/main.js            # inicialização
 js/modules/
