@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://alexandreosovski.github.io/software-house/sitemap.xml
+Sitemap: https://alexandreosovski.github.io/sitemap.xml

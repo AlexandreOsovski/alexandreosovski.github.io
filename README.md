@@ -30,7 +30,7 @@ favicon.svg, robots.txt, sitemap.xml
 
 ## Antes de publicar
 
-- **Publicação:** GitHub Pages em https://alexandreosovski.github.io/software-house/ (branch `main`, raiz).
+- **Publicação:** GitHub Pages em https://alexandreosovski.github.io/ (branch `main`, raiz).
   Ao usar domínio próprio, troque a URL em `index.html` (canonical/og), `robots.txt` e `sitemap.xml`.
 - **E-mail:** troque `contato@seudominio.com.br` em `index.html` e `js/modules/form.js` (`CONTACT_EMAIL`).
 - **Formulário:** sem configuração, ele abre o cliente de e-mail com a mensagem pronta. Para envio
